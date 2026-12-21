@@ -2,7 +2,7 @@
 
 **`Estudante de Engenharia Elétrica na Poli-USP`**
 
-Me chamo Geovana Amandio, sou natural de São Paulo e estudante de Engenharia Elétrica na Escola Politécnica da USP (Poli-USP). Concluí o ensino médio técnico na ETEC Mandaqui e sigo me especializando na área de tecnologia por meio da formação em Análise de Dados. Sou apaixonada por dados e tecnologia e aplico esses conhecimentos na prática como Coordenadora de Tecnologia no Cursinho Popular da Poli, onde organizo e analiso métricas de desempenho dos alunos, além de atuar com métricas e growth na Poli Júnior.".
+Me chamo Geovana Amandio, sou natural de São Paulo e estudante de Engenharia Elétrica na Escola Politécnica da USP (Poli-USP). Concluí o ensino médio técnico na ETEC Mandaqui e sigo me especializando na área de tecnologia por meio da formação em Análise de Dados. Sou apaixonada por dados e tecnologia e aplico esses conhecimentos na prática como Coordenadora de Tecnologia no Cursinho Popular da Poli, onde organizo e analiso métricas de desempenho dos alunos, além de atuar com métricas e growth na Poli Júnior.
 
 
 ### 🤖 Linguagens e Tecnologias
