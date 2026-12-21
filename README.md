@@ -13,7 +13,7 @@ Me chamo Geovana Amandio, sou natural de São Paulo e estudante de Engenharia El
     title="C" 
     width="30px" 
     style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/aarch64/aarch64-original.svg" />    
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/aarch64/aarch64-original.svg" 
 />
 
 <img 
@@ -88,11 +88,4 @@ Me chamo Geovana Amandio, sou natural de São Paulo e estudante de Engenharia El
 <br/>
 
 
-<img 
-      align="left" 
-      alt="GitHub Stats" 
-      height="200" 
-      src="https://github-readme-stats.vercel.app/api/top-langs/?username=larissakich&theme=tokyonight&layout=compact&custom_title=Tecnologias&langs_count=9" 
-  />
 
-</p>
